@@ -1,0 +1,3 @@
+C:\Users\PC35\source\repos\PRAKTIKA02.01(vtoraya proba)\PRAKTIKA02.01(vtoraya proba)\x64\Debug\PRAKTIKA02.01(vtoraya proba).vcxproj.AssemblyReference.cache
+C:\Users\PC35\source\repos\PRAKTIKA02.01(vtoraya proba)\PRAKTIKA02.01(vtoraya proba)\x64\Debug\PRAKTIKA0201vtorayaproba.MyForm.resources
+C:\Users\PC35\source\repos\PRAKTIKA02.01(vtoraya proba)\PRAKTIKA02.01(vtoraya proba)\x64\Debug\PRAKTIKA02.01(vtoraya proba).vcxproj.GenerateResource.cache
