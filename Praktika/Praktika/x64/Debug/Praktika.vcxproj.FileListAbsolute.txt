@@ -1,0 +1,3 @@
+C:\Users\PC13\source\repos\Praktika\Praktika\x64\Debug\Praktika.vcxproj.AssemblyReference.cache
+C:\Users\PC13\source\repos\Praktika\Praktika\x64\Debug\Praktika.MyForm.resources
+C:\Users\PC13\source\repos\Praktika\Praktika\x64\Debug\Praktika.vcxproj.GenerateResource.cache
